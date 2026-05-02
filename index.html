@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Clase Multinivel | Musicala</title>
+
+  <meta
+    name="description"
+    content="Aplicativo web pedagógico para orientar a docentes de Musicala en el manejo de clases multinivel con estrategias, ejemplos y herramientas prácticas."
+  />
+
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="apple-touch-icon" href="logo.png" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Fuente opcional desde Google Fonts. Si no carga, el sistema usa una fuente segura. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+</head>
+
+<body>
+  <div class="app-shell">
+    <!-- =========================
+      HEADER
+    ========================== -->
+    <header class="main-header">
+      <nav class="navbar" aria-label="Navegación principal">
+        <a href="#inicio" class="brand" aria-label="Ir al inicio de la guía Clase Multinivel Musicala">
+          <div class="brand-mark logo-brand" aria-hidden="true">
+            <img
+              src="logo.png"
+              alt=""
+              class="brand-logo"
+              width="32"
+              height="32"
+            />
+          </div>
+
+          <div class="brand-text">
+            <strong>Musicala</strong>
+            <span>Guía docente</span>
+          </div>
+        </a>
+
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="mainMenu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <ul class="nav-menu" id="mainMenu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#que-es">¿Qué es?</a></li>
+          <li><a href="#combinaciones">Combinaciones</a></li>
+          <li><a href="#estrategias">Estrategias</a></li>
+          <li><a href="#ejemplos">Ejemplos</a></li>
+          <li><a href="#planeador">Planeador</a></li>
+          <li><a href="#checklist">Checklist</a></li>
+        </ul>
+      </nav>
+
+      <section class="hero" id="inicio">
+        <div class="hero-content">
+          <p class="eyebrow">Formación docente Musicala</p>
+
+          <h1>Clase multinivel sin perder la cordura</h1>
+
+          <p class="hero-description">
+            Una guía práctica para acompañar estudiantes con distintos niveles,
+            ritmos y necesidades dentro de una misma clase artística.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#combinaciones" class="btn btn-primary">
+              Ver combinaciones
+            </a>
+
+            <a href="#planeador" class="btn btn-secondary">
+              Crear mini planeación
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Mensaje introductorio">
+          <div class="hero-card-icon" aria-hidden="true">🎭</div>
+
+          <h2>Esto pasa más de lo que parece</h2>
+
+          <p>
+            En artes es completamente común tener un estudiante avanzado,
+            uno intermedio y otro que apenas está entendiendo por dónde se
+            agarra el instrumento, el pincel, el cuerpo o la escena.
+          </p>
+
+          <p class="small-note">
+            La buena noticia: no es caos si hay estrategia. La mala: improvisar
+            eternamente no cuenta como estrategia, aunque la humanidad insista.
+          </p>
+        </aside>
+      </section>
+    </header>
+
+    <main>
+      <!-- =========================
+        INTRODUCCIÓN
+      ========================== -->
+      <section class="section" id="que-es">
+        <div class="section-heading">
+          <p class="eyebrow">Concepto base</p>
+          <h2>¿Qué es una clase multinivel?</h2>
+          <p>
+            Una clase multinivel es aquella en la que dos o más estudiantes
+            comparten un mismo espacio formativo, pero no se encuentran en el
+            mismo punto de aprendizaje.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🌱</div>
+            <h3>Diferentes puntos de partida</h3>
+            <p>
+              Algunos estudiantes llegan con experiencia previa, otros están
+              empezando desde cero y otros necesitan fortalecer bases antes de
+              avanzar.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🧠</div>
+            <h3>Diferentes ritmos</h3>
+            <p>
+              No todos comprenden, practican ni asimilan al mismo tiempo. Eso
+              no significa que estén fallando, significa que son personas, qué
+              sorpresa tan inconveniente.
+            </p>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">🎯</div>
+            <h3>Un mismo tema, varias metas</h3>
+            <p>
+              La clave no está en que todos hagan exactamente lo mismo, sino en
+              que todos trabajen una habilidad común desde retos adecuados.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+        COMBINACIONES
+      ========================== -->
+      <section class="section section-soft" id="combinaciones">
+        <div class="section-heading">
+          <p class="eyebrow">Diagnóstico rápido</p>
+          <h2>Combinaciones comunes de niveles</h2>
+          <p>
+            Selecciona una combinación para ver el reto principal, una estrategia
+            sugerida y un ejemplo de aplicación en clase.
+          </p>
+        </div>
+
+        <div class="level-selector">
+          <label for="levelCombination">Elige una combinación:</label>
+
+          <select id="levelCombination" class="input-control">
+            <option value="nuevo-medio">Nuevo + medio</option>
+            <option value="nuevo-alto">Nuevo + alto</option>
+            <option value="nuevo-altoalto">Nuevo + alto alto</option>
+            <option value="medio-alto">Medio + alto</option>
+            <option value="nuevo-medio-alto">Nuevo + medio + alto</option>
+            <option value="grupo-mixto">Grupo mixto amplio</option>
+          </select>
+        </div>
+
+        <article class="recommendation-card" id="recommendationCard">
+          <div class="recommendation-header">
+            <span class="badge">Recomendación</span>
+            <h3 id="recommendationTitle">Nuevo + medio</h3>
+          </div>
+
+          <div class="recommendation-content">
+            <div>
+              <h4>Reto principal</h4>
+              <p id="recommendationChallenge">
+                Acompañar al estudiante nuevo sin frenar el proceso del
+                estudiante medio.
+              </p>
+            </div>
+
+            <div>
+              <h4>Estrategia sugerida</h4>
+              <p id="recommendationStrategy">
+                Usar una actividad común con dos niveles de exigencia.
+              </p>
+            </div>
+
+            <div>
+              <h4>Ejemplo práctico</h4>
+              <p id="recommendationExample">
+                El estudiante nuevo trabaja la base del ejercicio, mientras el
+                estudiante medio agrega una variación o un reto técnico.
+              </p>
+            </div>
+
+            <div class="teacher-warning">
+              <h4>Nota docente</h4>
+              <p id="recommendationWarning">
+                No confundas acompañar con hacer todo por el estudiante. La
+                autonomía también se entrena.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <div class="combo-grid">
+          <article class="combo-card">
+            <h3>Alto + nuevo + medio</h3>
+            <p>
+              Ideal para trabajar por estaciones, misiones o retos escalonados.
+            </p>
+          </article>
+
+          <article class="combo-card">
+            <h3>Alto alto + nuevo</h3>
+            <p>
+              Requiere cuidar que el avanzado tenga reto real y el nuevo tenga
+              guía clara.
+            </p>
+          </article>
+
+          <article class="combo-card">
+            <h3>Medio + nuevo</h3>
+            <p>
+              Funciona muy bien con una misma actividad y objetivos adaptados.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+        ESTRATEGIAS
+      ========================== -->
+      <section class="section" id="estrategias">
+        <div class="section-heading">
+          <p class="eyebrow">Herramientas pedagógicas</p>
+          <h2>Estrategias para llevar la clase</h2>
+          <p>
+            Estas estrategias ayudan a organizar la clase sin dejar a nadie en
+            modo decoración pedagógica.
+          </p>
+        </div>
+
+        <div class="accordion-list">
+          <article class="accordion-item">
+            <button class="accordion-button" type="button">
+              <span>1. Objetivo común, tareas diferentes</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="accordion-panel">
+              <p>
+                Todos trabajan alrededor de una misma habilidad, pero cada
+                estudiante recibe una tarea ajustada a su proceso.
+              </p>
+
+              <ul>
+                <li><strong>Nuevo:</strong> reconoce o imita la base.</li>
+                <li><strong>Medio:</strong> consolida con mayor precisión.</li>
+                <li><strong>Alto:</strong> crea variaciones o profundiza.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-button" type="button">
+              <span>2. Trabajo por momentos</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="accordion-panel">
+              <p>
+                Divide la clase en bloques claros para que el grupo entienda
+                cuándo escucha, cuándo practica, cuándo recibe retroalimentación
+                y cuándo comparte.
+              </p>
+
+              <ol>
+                <li>Activación conjunta.</li>
+                <li>Explicación breve.</li>
+                <li>Trabajo diferenciado.</li>
+                <li>Revisión individual o por parejas.</li>
+                <li>Cierre común.</li>
+              </ol>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-button" type="button">
+              <span>3. Retos escalonados</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="accordion-panel">
+              <p>
+                Diseña una misma actividad con varios niveles de dificultad.
+                Así nadie queda por fuera y nadie se queda mirando al techo
+                esperando que la vida tenga sentido.
+              </p>
+
+              <ul>
+                <li><strong>Nivel 1:</strong> comprender la base.</li>
+                <li><strong>Nivel 2:</strong> repetir con seguridad.</li>
+                <li><strong>Nivel 3:</strong> variar o combinar.</li>
+                <li><strong>Nivel 4:</strong> crear, liderar o interpretar.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-button" type="button">
+              <span>4. Roles temporales</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="accordion-panel">
+              <p>
+                Asignar roles puede ayudar a ordenar el grupo, siempre que no
+                se use al estudiante avanzado como reemplazo del docente.
+              </p>
+
+              <ul>
+                <li><strong>Explorador:</strong> observa y prueba.</li>
+                <li><strong>Practicante:</strong> repite y consolida.</li>
+                <li><strong>Creador:</strong> propone variaciones.</li>
+                <li><strong>Modelo:</strong> demuestra brevemente una acción.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="accordion-item">
+            <button class="accordion-button" type="button">
+              <span>5. Microinstrucciones claras</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+
+            <div class="accordion-panel">
+              <p>
+                En vez de decir “practica mientras reviso”, entrega una acción
+                concreta, medible y breve.
+              </p>
+
+              <div class="example-box">
+                <p><strong>Menos claro:</strong> Practica esta parte.</p>
+                <p>
+                  <strong>Más claro:</strong> Repite este fragmento cinco veces:
+                  dos lento, dos con pulso constante y una intentando no mirar
+                  la guía.
+                </p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+        EJEMPLOS POR ÁREA
+      ========================== -->
+      <section class="section section-soft" id="ejemplos">
+        <div class="section-heading">
+          <p class="eyebrow">Aplicación artística</p>
+          <h2>Ejemplos por área</h2>
+          <p>
+            Una clase multinivel se puede manejar en música, danza, teatro y
+            artes plásticas. La humanidad sobrevivió a cosas más raras.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Ejemplos por área artística">
+          <button class="tab-button active" type="button" data-tab="musica">
+            Música
+          </button>
+          <button class="tab-button" type="button" data-tab="danza">
+            Danza
+          </button>
+          <button class="tab-button" type="button" data-tab="artes">
+            Artes plásticas
+          </button>
+          <button class="tab-button" type="button" data-tab="teatro">
+            Teatro
+          </button>
+        </div>
+
+        <div class="tab-panels">
+          <article class="tab-panel active" id="tab-musica">
+            <h3>Música</h3>
+            <p>
+              <strong>Situación:</strong> un estudiante ya toca melodías y otro
+              apenas inicia.
+            </p>
+
+            <ul>
+              <li><strong>Nuevo:</strong> marca pulso o toca una nota base.</li>
+              <li><strong>Medio:</strong> interpreta una melodía simplificada.</li>
+              <li><strong>Alto:</strong> agrega acompañamiento o variación.</li>
+            </ul>
+
+            <p class="small-note">
+              Todos participan en la misma experiencia musical, pero cada uno
+              desde un reto distinto.
+            </p>
+          </article>
+
+          <article class="tab-panel" id="tab-danza">
+            <h3>Danza</h3>
+            <p>
+              <strong>Situación:</strong> algunos estudiantes memorizan rápido
+              y otros necesitan más tiempo corporal.
+            </p>
+
+            <ul>
+              <li><strong>Nuevo:</strong> trabaja pasos base.</li>
+              <li><strong>Medio:</strong> suma brazos o dirección.</li>
+              <li><strong>Alto:</strong> agrega expresión, dinámica o desplazamiento.</li>
+            </ul>
+
+            <p class="small-note">
+              La secuencia puede ser la misma, pero el nivel de exigencia cambia.
+            </p>
+          </article>
+
+          <article class="tab-panel" id="tab-artes">
+            <h3>Artes plásticas</h3>
+            <p>
+              <strong>Situación:</strong> un estudiante domina materiales y otro
+              apenas explora herramientas básicas.
+            </p>
+
+            <ul>
+              <li><strong>Nuevo:</strong> identifica formas y color.</li>
+              <li><strong>Medio:</strong> aplica una técnica específica.</li>
+              <li><strong>Alto:</strong> propone una composición personal.</li>
+            </ul>
+
+            <p class="small-note">
+              El objetivo común puede ser composición, color o técnica, pero la
+              profundidad se adapta.
+            </p>
+          </article>
+
+          <article class="tab-panel" id="tab-teatro">
+            <h3>Teatro</h3>
+            <p>
+              <strong>Situación:</strong> algunos estudiantes tienen seguridad
+              escénica y otros están empezando a expresarse.
+            </p>
+
+            <ul>
+              <li><strong>Nuevo:</strong> explora gesto, voz o emoción.</li>
+              <li><strong>Medio:</strong> interactúa con un compañero.</li>
+              <li><strong>Alto:</strong> construye personaje, intención o conflicto.</li>
+            </ul>
+
+            <p class="small-note">
+              No todo el mundo tiene que lanzarse a improvisar como si estuviera
+              en Broadway. Paso a paso también cuenta.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+        PLANEADOR
+      ========================== -->
+      <section class="section" id="planeador">
+        <div class="section-heading">
+          <p class="eyebrow">Herramienta práctica</p>
+          <h2>Planeador rápido de clase multinivel</h2>
+          <p>
+            Completa los campos y genera una estructura básica para orientar la
+            clase. No reemplaza la planeación docente, pero ayuda a no entrar al
+            salón confiando únicamente en la fe y el café.
+          </p>
+        </div>
+
+        <form class="planner-form" id="plannerForm">
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="classArea">Área artística</label>
+              <select id="classArea" class="input-control" required>
+                <option value="">Selecciona un área</option>
+                <option value="Música">Música</option>
+                <option value="Danza">Danza</option>
+                <option value="Artes plásticas">Artes plásticas</option>
+                <option value="Teatro">Teatro</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="classTopic">Tema de la clase</label>
+              <input
+                id="classTopic"
+                class="input-control"
+                type="text"
+                placeholder="Ej: ritmo, secuencia, color, improvisación..."
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="classDuration">Duración</label>
+              <select id="classDuration" class="input-control" required>
+                <option value="">Selecciona duración</option>
+                <option value="30 minutos">30 minutos</option>
+                <option value="45 minutos">45 minutos</option>
+                <option value="60 minutos">60 minutos</option>
+                <option value="90 minutos">90 minutos</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="studentLevels">Niveles presentes</label>
+              <select id="studentLevels" class="input-control" required>
+                <option value="">Selecciona combinación</option>
+                <option value="nuevo-medio">Nuevo + medio</option>
+                <option value="nuevo-alto">Nuevo + alto</option>
+                <option value="nuevo-altoalto">Nuevo + alto alto</option>
+                <option value="medio-alto">Medio + alto</option>
+                <option value="nuevo-medio-alto">Nuevo + medio + alto</option>
+                <option value="grupo-mixto">Grupo mixto amplio</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="classGoal">Objetivo común</label>
+            <textarea
+              id="classGoal"
+              class="input-control"
+              rows="4"
+              placeholder="Ej: fortalecer la precisión rítmica desde diferentes niveles de dificultad."
+              required
+            ></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit">
+            Generar estructura sugerida
+          </button>
+        </form>
+
+        <article class="planner-result hidden" id="plannerResult" aria-live="polite">
+          <div class="result-header">
+            <span class="badge">Mini planeación</span>
+            <h3>Estructura sugerida</h3>
+          </div>
+
+          <div id="plannerOutput"></div>
+
+          <button class="btn btn-secondary" type="button" id="copyPlanButton">
+            Copiar planeación
+          </button>
+        </article>
+      </section>
+
+      <!-- =========================
+        FRASES DOCENTES
+      ========================== -->
+      <section class="section section-soft" id="frases">
+        <div class="section-heading">
+          <p class="eyebrow">Comunicación en clase</p>
+          <h2>Frases útiles para docentes</h2>
+          <p>
+            Algunas frases sencillas para explicar la dinámica multinivel sin
+            sonar como manual institucional con sueño acumulado.
+          </p>
+        </div>
+
+        <div class="phrase-grid">
+          <article class="phrase-card">
+            “Vamos a trabajar el mismo tema, pero cada uno tendrá un reto
+            diferente.”
+          </article>
+
+          <article class="phrase-card">
+            “Tu objetivo hoy no es hacerlo rápido, sino hacerlo claro.”
+          </article>
+
+          <article class="phrase-card">
+            “Tú ya dominas la base, así que ahora vas a crear una variación.”
+          </article>
+
+          <article class="phrase-card">
+            “Observa primero, luego lo hacemos juntos.”
+          </article>
+
+          <article class="phrase-card">
+            “No estamos compitiendo por nivel; estamos construyendo proceso.”
+          </article>
+
+          <article class="phrase-card">
+            “Cada uno tiene una meta distinta, pero todos trabajan una misma
+            habilidad.”
+          </article>
+        </div>
+      </section>
+
+      <!-- =========================
+        CHECKLIST
+      ========================== -->
+      <section class="section" id="checklist">
+        <div class="section-heading">
+          <p class="eyebrow">Antes de clase</p>
+          <h2>Checklist docente</h2>
+          <p>
+            Una revisión rápida para entrar a clase con intención pedagógica y
+            no únicamente con esperanza, que es muy bonita pero no planea sola.
+          </p>
+        </div>
+
+        <div class="checklist-card">
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>Identifiqué los niveles presentes en la clase.</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>Definí un objetivo común para todo el grupo.</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>Preparé tareas diferenciadas según el nivel.</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>El estudiante avanzado tiene un reto real.</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>El estudiante nuevo tiene instrucciones claras y posibles.</span>
+          </label>
+
+          <label class="check-item">
+            <input type="checkbox" />
+            <span>Tengo un cierre común para evidenciar el aprendizaje.</span>
+          </label>
+
+          <div class="check-progress">
+            <div class="check-progress-bar" id="checkProgressBar"></div>
+          </div>
+
+          <p class="check-progress-text" id="checkProgressText">
+            0 de 6 elementos completados
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================
+        CIERRE
+      ========================== -->
+      <section class="closing-section">
+        <div class="closing-card">
+          <p class="eyebrow">Idea clave</p>
+          <h2>No se trata de igualar a todos, sino de acompañar procesos</h2>
+          <p>
+            La clase multinivel funciona mejor cuando el docente diseña una
+            experiencia común con caminos diferenciados. Cada estudiante debe
+            sentir que tiene un reto posible, claro y significativo.
+          </p>
+
+          <a href="#inicio" class="btn btn-primary">Volver al inicio</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================
+      FOOTER
+    ========================== -->
+    <footer class="main-footer">
+      <p>
+        Musicala | Escuela de artes
+      </p>
+
+      <p>
+        Guía pedagógica para docentes en clases multinivel.
+      </p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
